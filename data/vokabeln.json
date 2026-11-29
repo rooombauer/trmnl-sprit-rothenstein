@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-11-28T08:55:39Z",
-  "date": "2026-11-28",
+  "updated_at": "2026-11-29T02:09:00Z",
+  "date": "2026-11-29",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "sometimes",
-      "de": "manchmal",
-      "type": "Adverb",
-      "example": "Sometimes I help Dad in the garden."
-    },
-    {
-      "en": "to swim",
-      "de": "schwimmen",
-      "type": "Verb",
-      "example": "Can you swim?"
-    },
-    {
-      "en": "loud",
-      "de": "laut",
-      "type": "Adjektiv",
-      "example": "The music is too loud."
-    },
-    {
-      "en": "budgie",
-      "de": "der Wellensittich",
+      "en": "uncle",
+      "de": "der Onkel",
       "type": "Nomen",
-      "example": "Our budgie can say hello."
+      "example": "My uncle has a big dog."
+    },
+    {
+      "en": "to hurry",
+      "de": "sich beeilen",
+      "type": "Verb",
+      "example": "Hurry up, the bus is here!"
+    },
+    {
+      "en": "hobby",
+      "de": "das Hobby",
+      "type": "Nomen",
+      "example": "My hobby is drawing comics."
+    },
+    {
+      "en": "parents",
+      "de": "die Eltern",
+      "type": "Nomen",
+      "example": "My parents work in Jena."
     }
   ],
   "days": {
-    "2026-11-28": {
-      "words": [
-        {
-          "en": "sometimes",
-          "de": "manchmal",
-          "type": "Adverb",
-          "example": "Sometimes I help Dad in the garden."
-        },
-        {
-          "en": "to swim",
-          "de": "schwimmen",
-          "type": "Verb",
-          "example": "Can you swim?"
-        },
-        {
-          "en": "loud",
-          "de": "laut",
-          "type": "Adjektiv",
-          "example": "The music is too loud."
-        },
-        {
-          "en": "budgie",
-          "de": "der Wellensittich",
-          "type": "Nomen",
-          "example": "Our budgie can say hello."
-        }
-      ],
-      "gestern": [
-        "verlieren",
-        "durstig",
-        "erklären",
-        "fangen"
-      ]
-    },
     "2026-11-29": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "verlassen, losgehen",
         "erzählen",
         "weinen"
+      ]
+    },
+    "2026-12-06": {
+      "words": [
+        {
+          "en": "tomorrow",
+          "de": "morgen",
+          "type": "Adverb",
+          "example": "We have a test tomorrow."
+        },
+        {
+          "en": "exciting",
+          "de": "spannend",
+          "type": "Adjektiv",
+          "example": "The book is very exciting."
+        },
+        {
+          "en": "season",
+          "de": "die Jahreszeit",
+          "type": "Nomen",
+          "example": "Autumn is my favourite season."
+        },
+        {
+          "en": "delicious",
+          "de": "lecker",
+          "type": "Adjektiv",
+          "example": "This soup is delicious!"
+        }
+      ],
+      "gestern": [
+        "zuhören",
+        "nass",
+        "der Löffel",
+        "das Schlafzimmer"
       ]
     }
   }
