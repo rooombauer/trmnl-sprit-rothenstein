@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-11-30T02:44:07Z",
+  "updated_at": "2026-11-30T09:53:31Z",
   "date": "2026-11-30",
   "local": [
+    {
+      "title": "Sie denken zu Weihnachten an die Menschen in Jena, die von vielen vergessen sind",
+      "teaser": "Die Initiative „Gemeinsam gegen Einsam“ verteilt in Lobeda wieder Geschenke.",
+      "source": "OTZ Jena"
+    },
     {
       "title": "Jena am Samstag: Die Nachrichten zum Start ins Wochenende",
       "teaser": "Erfolgreiche Nachwuchsmusiker, ein Adventskonzert und der Kunstadventsmarkt: Diese …",
       "source": "OTZ Jena"
-    },
-    {
-      "title": "Video: So läuft die Saison auf der Weihnachtsbaumplantage \"Thüringer Tannenhof\"",
-      "teaser": "Wer ganz sicher gehen will auf der Jagd nach dem optimalen und besonders frischen Baum, …",
-      "source": "MDR Thüringen"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Jena am Samstag: Die Nachrichten zum Start ins Wochenende",
-      "teaser": "Erfolgreiche Nachwuchsmusiker, ein Adventskonzert und der Kunstadventsmarkt: Diese …",
+      "title": "Sie denken zu Weihnachten an die Menschen in Jena, die von vielen vergessen sind",
+      "teaser": "Die Initiative „Gemeinsam gegen Einsam“ verteilt in Lobeda wieder Geschenke.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Video: So läuft die Saison auf der Weihnachtsbaumplantage \"Thüringer Tannenhof\"",
-      "teaser": "Wer ganz sicher gehen will auf der Jagd nach dem optimalen und besonders frischen Baum, …",
-      "source": "MDR Thüringen"
+      "title": "Jena am Samstag: Die Nachrichten zum Start ins Wochenende",
+      "teaser": "Erfolgreiche Nachwuchsmusiker, ein Adventskonzert und der Kunstadventsmarkt: Diese …",
+      "source": "OTZ Jena"
     }
   ],
   "joke": "Ich habe mit der Pflanze ausgemacht, sie nur noch einmal im Monat zu gießen. Sie ist darauf eingegangen.",
@@ -37,5 +37,5 @@
     "2026-12-06": "Was ist gesund und kräftig und spielt den Beleidigten? – Ein Schmollkornbrot.",
     "2026-12-07": "Ich habe bei Spiderman angerufen, aber er hatte kein Netz."
   },
-  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
+  "source": "OTZ Jena · Witze: witzapi.de"
 }
