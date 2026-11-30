@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-11-29T08:48:31Z",
-  "date": "2026-11-29",
+  "updated_at": "2026-11-30T02:44:03Z",
+  "date": "2026-11-30",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "uncle",
-      "de": "der Onkel",
-      "type": "Nomen",
-      "example": "My uncle has a big dog."
+      "en": "angry",
+      "de": "wütend",
+      "type": "Adjektiv",
+      "example": "Don't be angry with me!"
     },
     {
-      "en": "to hurry",
-      "de": "sich beeilen",
+      "en": "guinea pig",
+      "de": "das Meerschweinchen",
+      "type": "Nomen",
+      "example": "My guinea pig eats carrots."
+    },
+    {
+      "en": "to remember",
+      "de": "sich erinnern",
       "type": "Verb",
-      "example": "Hurry up, the bus is here!"
+      "example": "I can't remember his name."
     },
     {
-      "en": "hobby",
-      "de": "das Hobby",
+      "en": "jacket",
+      "de": "die Jacke",
       "type": "Nomen",
-      "example": "My hobby is drawing comics."
-    },
-    {
-      "en": "parents",
-      "de": "die Eltern",
-      "type": "Nomen",
-      "example": "My parents work in Jena."
+      "example": "It's cold. Wear your jacket!"
     }
   ],
   "days": {
-    "2026-11-29": {
-      "words": [
-        {
-          "en": "uncle",
-          "de": "der Onkel",
-          "type": "Nomen",
-          "example": "My uncle has a big dog."
-        },
-        {
-          "en": "to hurry",
-          "de": "sich beeilen",
-          "type": "Verb",
-          "example": "Hurry up, the bus is here!"
-        },
-        {
-          "en": "hobby",
-          "de": "das Hobby",
-          "type": "Nomen",
-          "example": "My hobby is drawing comics."
-        },
-        {
-          "en": "parents",
-          "de": "die Eltern",
-          "type": "Nomen",
-          "example": "My parents work in Jena."
-        }
-      ],
-      "gestern": [
-        "manchmal",
-        "schwimmen",
-        "laut",
-        "der Wellensittich"
-      ]
-    },
     "2026-11-30": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "nass",
         "der Löffel",
         "das Schlafzimmer"
+      ]
+    },
+    "2026-12-07": {
+      "words": [
+        {
+          "en": "question",
+          "de": "die Frage",
+          "type": "Nomen",
+          "example": "Can I ask a question?"
+        },
+        {
+          "en": "garden",
+          "de": "der Garten",
+          "type": "Nomen",
+          "example": "We have an apple tree in our garden."
+        },
+        {
+          "en": "to throw",
+          "de": "werfen",
+          "type": "Verb",
+          "example": "Throw the ball to me!"
+        },
+        {
+          "en": "to arrive",
+          "de": "ankommen",
+          "type": "Verb",
+          "example": "The train arrives at seven."
+        }
+      ],
+      "gestern": [
+        "morgen",
+        "spannend",
+        "die Jahreszeit",
+        "lecker"
       ]
     }
   }
