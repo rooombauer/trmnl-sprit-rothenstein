@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-11-30T09:53:27Z",
-  "date": "2026-11-30",
+  "updated_at": "2026-12-01T09:57:33Z",
+  "date": "2026-12-01",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "angry",
-      "de": "wütend",
-      "type": "Adjektiv",
-      "example": "Don't be angry with me!"
+      "en": "It's my turn.",
+      "de": "Ich bin dran.",
+      "type": "Redewendung",
+      "example": "Give me the dice, it's my turn!"
     },
     {
-      "en": "guinea pig",
-      "de": "das Meerschweinchen",
-      "type": "Nomen",
-      "example": "My guinea pig eats carrots."
-    },
-    {
-      "en": "to remember",
-      "de": "sich erinnern",
+      "en": "to wait",
+      "de": "warten",
       "type": "Verb",
-      "example": "I can't remember his name."
+      "example": "Wait for me, please!"
     },
     {
-      "en": "jacket",
-      "de": "die Jacke",
-      "type": "Nomen",
-      "example": "It's cold. Wear your jacket!"
+      "en": "easy",
+      "de": "leicht, einfach",
+      "type": "Adjektiv",
+      "example": "The test was easy."
+    },
+    {
+      "en": "What's the matter?",
+      "de": "Was ist los?",
+      "type": "Redewendung",
+      "example": "You look sad. What's the matter?"
     }
   ],
   "days": {
-    "2026-11-30": {
-      "words": [
-        {
-          "en": "angry",
-          "de": "wütend",
-          "type": "Adjektiv",
-          "example": "Don't be angry with me!"
-        },
-        {
-          "en": "guinea pig",
-          "de": "das Meerschweinchen",
-          "type": "Nomen",
-          "example": "My guinea pig eats carrots."
-        },
-        {
-          "en": "to remember",
-          "de": "sich erinnern",
-          "type": "Verb",
-          "example": "I can't remember his name."
-        },
-        {
-          "en": "jacket",
-          "de": "die Jacke",
-          "type": "Nomen",
-          "example": "It's cold. Wear your jacket!"
-        }
-      ],
-      "gestern": [
-        "der Onkel",
-        "sich beeilen",
-        "das Hobby",
-        "die Eltern"
-      ]
-    },
     "2026-12-01": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "spannend",
         "die Jahreszeit",
         "lecker"
+      ]
+    },
+    "2026-12-08": {
+      "words": [
+        {
+          "en": "clothes",
+          "de": "die Kleidung",
+          "type": "Nomen",
+          "example": "Put your clothes in the cupboard."
+        },
+        {
+          "en": "homework",
+          "de": "die Hausaufgaben",
+          "type": "Nomen",
+          "example": "I always do my homework after lunch."
+        },
+        {
+          "en": "quiet",
+          "de": "leise, ruhig",
+          "type": "Adjektiv",
+          "example": "Please be quiet in the library."
+        },
+        {
+          "en": "to write",
+          "de": "schreiben",
+          "type": "Verb",
+          "example": "Please write your name on the paper."
+        }
+      ],
+      "gestern": [
+        "die Frage",
+        "der Garten",
+        "werfen",
+        "ankommen"
       ]
     }
   }
