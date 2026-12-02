@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-01T17:25:59Z",
-  "date": "2026-12-01",
+  "updated_at": "2026-12-02T16:49:53Z",
+  "date": "2026-12-02",
   "local": [
     {
-      "title": "Schlittschuhe, Glühwein und jede Menge Eis: Ein Besuch in der Eiswelt Jena",
-      "teaser": "In der Eiswelt Jena dreht sich alles um Familienspaß, Schlittschuhlaufen und besondere …",
-      "source": "OTZ Jena"
+      "title": "Die Energiewende auf besondere Weise zu erleben",
+      "teaser": "Veranstaltungen im Rahmen der Ausstellung „ENERGIE – WAS UNS BEWEGT“ im Dezember",
+      "source": "Stadt Jena"
     },
     {
-      "title": "Skifahren, Rudern und Parkour: Das ist in diesem Schuljahr neu im Sportunterricht",
-      "teaser": "Der Sportunterricht wandelt sich: Bewegungsfelder sollen gegen zunehmenden …",
+      "title": "Stadt gibt 50.000 Euro: Diese fünf Projekte in Jena können sich über den Erfolg freuen",
+      "teaser": "Die Abstimmung zum Bürgerbudget ist beendet – mit einem Rekordergebnis.",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Schlittschuhe, Glühwein und jede Menge Eis: Ein Besuch in der Eiswelt Jena",
-      "teaser": "In der Eiswelt Jena dreht sich alles um Familienspaß, Schlittschuhlaufen und besondere …",
-      "source": "OTZ Jena"
+      "title": "Die Energiewende auf besondere Weise zu erleben",
+      "teaser": "Veranstaltungen im Rahmen der Ausstellung „ENERGIE – WAS UNS BEWEGT“ im Dezember",
+      "source": "Stadt Jena"
     },
     {
-      "title": "Skifahren, Rudern und Parkour: Das ist in diesem Schuljahr neu im Sportunterricht",
-      "teaser": "Der Sportunterricht wandelt sich: Bewegungsfelder sollen gegen zunehmenden …",
+      "title": "Stadt gibt 50.000 Euro: Diese fünf Projekte in Jena können sich über den Erfolg freuen",
+      "teaser": "Die Abstimmung zum Bürgerbudget ist beendet – mit einem Rekordergebnis.",
       "source": "OTZ Jena"
     }
   ],
-  "joke": "Was ist braun, klebrig und läuft in der Wüste umher? – Ein Karamel.",
+  "joke": "Was ist der Unterschied zwischen Schule und Lidl?\nLidl lohnt sich!",
   "jokes_by_day": {
-    "2026-12-01": "Was ist braun, klebrig und läuft in der Wüste umher? – Ein Karamel.",
     "2026-12-02": "Was ist der Unterschied zwischen Schule und Lidl?\nLidl lohnt sich!",
     "2026-12-03": "Was sagt ein Bauer, der seinen Traktor sucht?\n\"Wo ist mein Traktor?\"",
     "2026-12-04": "Was macht ein Mathe-Lehrer im Garten?\nEr zieht Wurzeln.",
     "2026-12-05": "Treffen sich zwei Magneten. Sagt der Eine: \"Was soll ich heute bloß anziehen...?\"",
     "2026-12-06": "Was ist gesund und kräftig und spielt den Beleidigten? – Ein Schmollkornbrot.",
     "2026-12-07": "Ich habe bei Spiderman angerufen, aber er hatte kein Netz.",
-    "2026-12-08": "Was ist groß, grau und telefoniert aus Afrika? – Ein Telefant."
+    "2026-12-08": "Was ist groß, grau und telefoniert aus Afrika? – Ein Telefant.",
+    "2026-12-09": "Wisst ihr was der Hammer ist? – Ein Werkzeug."
   },
-  "source": "OTZ Jena · Witze: witzapi.de"
+  "source": "OTZ Jena, Stadt Jena · Witze: witzapi.de"
 }
