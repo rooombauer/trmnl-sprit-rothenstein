@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T20:52:53Z",
-  "updated_local": "01.12. 21:52",
+  "updated_at": "2026-12-02T07:46:58Z",
+  "updated_local": "02.12. 08:46",
   "location": "Rothenstein",
   "radius_km": 10,
   "stations": [
@@ -45,7 +45,7 @@
       "dist": "5,4 km",
       "price_main": "1,76",
       "price_sup": "9",
-      "open": false,
+      "open": true,
       "cheapest": false
     }
   ],
@@ -91,7 +91,7 @@
         "x": 227.9,
         "y": 24.3,
         "brand": "LEO",
-        "price_main": "1,80",
+        "price_main": "1,79",
         "price_sup": "9",
         "anchor": "start",
         "lx": 236.9,
@@ -101,7 +101,7 @@
         "x": 158.1,
         "y": 67.6,
         "brand": "ARAL",
-        "price_main": "1,81",
+        "price_main": "1,80",
         "price_sup": "9",
         "anchor": "start",
         "lx": 167.1,
