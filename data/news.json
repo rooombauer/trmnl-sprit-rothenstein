@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-02T16:49:53Z",
+  "updated_at": "2026-12-02T22:45:09Z",
   "date": "2026-12-02",
   "local": [
     {
-      "title": "Die Energiewende auf besondere Weise zu erleben",
-      "teaser": "Veranstaltungen im Rahmen der Ausstellung „ENERGIE – WAS UNS BEWEGT“ im Dezember",
-      "source": "Stadt Jena"
+      "title": "Auf einen Schwatz mit Oma: Wie und worüber Jung und Alt in Thüringen miteinander reden",
+      "teaser": "Wetter oder Weltlage?",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Stadt gibt 50.000 Euro: Diese fünf Projekte in Jena können sich über den Erfolg freuen",
-      "teaser": "Die Abstimmung zum Bürgerbudget ist beendet – mit einem Rekordergebnis.",
+      "title": "„Ein Geben und Nehmen“: Warum der Chef einer Kfz-Werkstatt im Saale-Holzland sein Preisgeld spendet",
+      "teaser": "Ricco Bauer erhält eine Auszeichnung und spendet das Preisgeld an den Kindergarten …",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Die Energiewende auf besondere Weise zu erleben",
-      "teaser": "Veranstaltungen im Rahmen der Ausstellung „ENERGIE – WAS UNS BEWEGT“ im Dezember",
-      "source": "Stadt Jena"
+      "title": "Auf einen Schwatz mit Oma: Wie und worüber Jung und Alt in Thüringen miteinander reden",
+      "teaser": "Wetter oder Weltlage?",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Stadt gibt 50.000 Euro: Diese fünf Projekte in Jena können sich über den Erfolg freuen",
-      "teaser": "Die Abstimmung zum Bürgerbudget ist beendet – mit einem Rekordergebnis.",
+      "title": "„Ein Geben und Nehmen“: Warum der Chef einer Kfz-Werkstatt im Saale-Holzland sein Preisgeld spendet",
+      "teaser": "Ricco Bauer erhält eine Auszeichnung und spendet das Preisgeld an den Kindergarten …",
       "source": "OTZ Jena"
     }
   ],
@@ -37,5 +37,5 @@
     "2026-12-08": "Was ist groß, grau und telefoniert aus Afrika? – Ein Telefant.",
     "2026-12-09": "Wisst ihr was der Hammer ist? – Ein Werkzeug."
   },
-  "source": "OTZ Jena, Stadt Jena · Witze: witzapi.de"
+  "source": "OTZ Jena · Witze: witzapi.de"
 }
