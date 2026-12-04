@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-04T02:00:11Z",
+  "updated_at": "2026-12-04T10:40:27Z",
   "date": "2026-12-04",
   "local": [
     {
-      "title": "Spotify Wrapped: Ein Star aus Südkorea schafft es in Jena an die Spitze",
-      "teaser": "Der Streamingdienst hat seinen Jahresrückblick veröffentlicht.",
+      "title": "Ehemaliger Schulleiter und alter Chef des Planetariums in Jena geben Antworten auf überraschende Fragen",
+      "teaser": "Mit über 300 Illustrationen veranschaulichen Carsten Müller und Hans Meinl in ihrem …",
       "source": "OTZ Jena"
     },
     {
-      "title": "Die ganze Welt in einem Haus: Auszeichnung für gelebte Vielfalt und Inklusion",
-      "teaser": "Ernst-Abbe-Bücherei erhält Gütesiegel „Interkulturell orientierte Einrichtung“",
-      "source": "Stadt Jena"
+      "title": "Nora lebt im Heim in Jena und hat einen Wunsch: Jeder kann jetzt Weihnachtswünsche wahr machen",
+      "teaser": "Der Bank-Azubi Heinrich Beyersdorff hat die Wunschkugel-Aktion für Kinder im Heim am …",
+      "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Spotify Wrapped: Ein Star aus Südkorea schafft es in Jena an die Spitze",
-      "teaser": "Der Streamingdienst hat seinen Jahresrückblick veröffentlicht.",
+      "title": "Ehemaliger Schulleiter und alter Chef des Planetariums in Jena geben Antworten auf überraschende Fragen",
+      "teaser": "Mit über 300 Illustrationen veranschaulichen Carsten Müller und Hans Meinl in ihrem …",
       "source": "OTZ Jena"
     },
     {
-      "title": "Die ganze Welt in einem Haus: Auszeichnung für gelebte Vielfalt und Inklusion",
-      "teaser": "Ernst-Abbe-Bücherei erhält Gütesiegel „Interkulturell orientierte Einrichtung“",
-      "source": "Stadt Jena"
+      "title": "Nora lebt im Heim in Jena und hat einen Wunsch: Jeder kann jetzt Weihnachtswünsche wahr machen",
+      "teaser": "Der Bank-Azubi Heinrich Beyersdorff hat die Wunschkugel-Aktion für Kinder im Heim am …",
+      "source": "OTZ Jena"
     }
   ],
   "joke": "Was macht ein Mathe-Lehrer im Garten?\nEr zieht Wurzeln.",
@@ -37,5 +37,5 @@
     "2026-12-10": "Wie nennt man Kaninchen im Fitnessstudio? – Pumpernickel.",
     "2026-12-11": "Ich liebe Schuhe. Egal wie viele Kekse ich esse, sie passen immer."
   },
-  "source": "OTZ Jena, Stadt Jena · Witze: witzapi.de"
+  "source": "OTZ Jena · Witze: witzapi.de"
 }
