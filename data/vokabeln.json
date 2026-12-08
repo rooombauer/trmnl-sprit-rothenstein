@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-07T09:51:44Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-08T07:07:45Z",
+  "date": "2026-12-08",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "question",
-      "de": "die Frage",
+      "en": "clothes",
+      "de": "die Kleidung",
       "type": "Nomen",
-      "example": "Can I ask a question?"
+      "example": "Put your clothes in the cupboard."
     },
     {
-      "en": "garden",
-      "de": "der Garten",
+      "en": "homework",
+      "de": "die Hausaufgaben",
       "type": "Nomen",
-      "example": "We have an apple tree in our garden."
+      "example": "I always do my homework after lunch."
     },
     {
-      "en": "to throw",
-      "de": "werfen",
-      "type": "Verb",
-      "example": "Throw the ball to me!"
+      "en": "quiet",
+      "de": "leise, ruhig",
+      "type": "Adjektiv",
+      "example": "Please be quiet in the library."
     },
     {
-      "en": "to arrive",
-      "de": "ankommen",
+      "en": "to write",
+      "de": "schreiben",
       "type": "Verb",
-      "example": "The train arrives at seven."
+      "example": "Please write your name on the paper."
     }
   ],
   "days": {
-    "2026-12-07": {
-      "words": [
-        {
-          "en": "question",
-          "de": "die Frage",
-          "type": "Nomen",
-          "example": "Can I ask a question?"
-        },
-        {
-          "en": "garden",
-          "de": "der Garten",
-          "type": "Nomen",
-          "example": "We have an apple tree in our garden."
-        },
-        {
-          "en": "to throw",
-          "de": "werfen",
-          "type": "Verb",
-          "example": "Throw the ball to me!"
-        },
-        {
-          "en": "to arrive",
-          "de": "ankommen",
-          "type": "Verb",
-          "example": "The train arrives at seven."
-        }
-      ],
-      "gestern": [
-        "morgen",
-        "spannend",
-        "die Jahreszeit",
-        "lecker"
-      ]
-    },
     "2026-12-08": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "der Radiergummi",
         "die Küche",
         "immer"
+      ]
+    },
+    "2026-12-15": {
+      "words": [
+        {
+          "en": "to cook",
+          "de": "kochen",
+          "type": "Verb",
+          "example": "Dad cooks spaghetti on Fridays."
+        },
+        {
+          "en": "Hurry up!",
+          "de": "Beeil dich!",
+          "type": "Redewendung",
+          "example": "Hurry up, we're late!"
+        },
+        {
+          "en": "match",
+          "de": "das Spiel",
+          "type": "Nomen",
+          "example": "The match starts at three."
+        },
+        {
+          "en": "favourite",
+          "de": "Lieblings-",
+          "type": "Adjektiv",
+          "example": "What's your favourite colour?"
+        }
+      ],
+      "gestern": [
+        "die Schwester",
+        "neben",
+        "zwischen",
+        "ins Bett gehen"
       ]
     }
   }
