@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-08T11:52:58Z",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09T05:50:30Z",
+  "date": "2026-12-09",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "clothes",
-      "de": "die Kleidung",
+      "en": "grandma",
+      "de": "die Oma",
       "type": "Nomen",
-      "example": "Put your clothes in the cupboard."
+      "example": "We visit my grandma on Sundays."
     },
     {
-      "en": "homework",
-      "de": "die Hausaufgaben",
+      "en": "present",
+      "de": "das Geschenk",
       "type": "Nomen",
-      "example": "I always do my homework after lunch."
+      "example": "Thank you for the present!"
     },
     {
-      "en": "quiet",
-      "de": "leise, ruhig",
-      "type": "Adjektiv",
-      "example": "Please be quiet in the library."
-    },
-    {
-      "en": "to write",
-      "de": "schreiben",
+      "en": "to tidy up",
+      "de": "aufräumen",
       "type": "Verb",
-      "example": "Please write your name on the paper."
+      "example": "Please tidy up your room."
+    },
+    {
+      "en": "vegetables",
+      "de": "das Gemüse",
+      "type": "Nomen",
+      "example": "Vegetables are good for you."
     }
   ],
   "days": {
-    "2026-12-08": {
-      "words": [
-        {
-          "en": "clothes",
-          "de": "die Kleidung",
-          "type": "Nomen",
-          "example": "Put your clothes in the cupboard."
-        },
-        {
-          "en": "homework",
-          "de": "die Hausaufgaben",
-          "type": "Nomen",
-          "example": "I always do my homework after lunch."
-        },
-        {
-          "en": "quiet",
-          "de": "leise, ruhig",
-          "type": "Adjektiv",
-          "example": "Please be quiet in the library."
-        },
-        {
-          "en": "to write",
-          "de": "schreiben",
-          "type": "Verb",
-          "example": "Please write your name on the paper."
-        }
-      ],
-      "gestern": [
-        "die Frage",
-        "der Garten",
-        "werfen",
-        "ankommen"
-      ]
-    },
     "2026-12-09": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "neben",
         "zwischen",
         "ins Bett gehen"
+      ]
+    },
+    "2026-12-16": {
+      "words": [
+        {
+          "en": "funny",
+          "de": "lustig",
+          "type": "Adjektiv",
+          "example": "The film was really funny."
+        },
+        {
+          "en": "boring",
+          "de": "langweilig",
+          "type": "Adjektiv",
+          "example": "Rainy Sundays are boring."
+        },
+        {
+          "en": "friendly",
+          "de": "freundlich",
+          "type": "Adjektiv",
+          "example": "Our neighbours are friendly."
+        },
+        {
+          "en": "shoes",
+          "de": "die Schuhe",
+          "type": "Nomen",
+          "example": "Take off your shoes, please."
+        }
+      ],
+      "gestern": [
+        "kochen",
+        "Beeil dich!",
+        "das Spiel",
+        "Lieblings-"
       ]
     }
   }
