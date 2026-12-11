@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-10T15:24:06Z",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T10:55:20Z",
+  "date": "2026-12-11",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "in front of",
-      "de": "vor",
-      "type": "Präposition",
-      "example": "Meet me in front of the school."
-    },
-    {
-      "en": "to hope",
-      "de": "hoffen",
+      "en": "to look for",
+      "de": "suchen",
       "type": "Verb",
-      "example": "I hope you feel better soon."
+      "example": "I'm looking for my pencil."
     },
     {
-      "en": "to get up",
-      "de": "aufstehen",
-      "type": "Verb",
-      "example": "I get up at half past five."
-    },
-    {
-      "en": "subject",
-      "de": "das Schulfach",
+      "en": "mistake",
+      "de": "der Fehler",
       "type": "Nomen",
-      "example": "My favourite subject is biology."
+      "example": "Everybody makes mistakes."
+    },
+    {
+      "en": "behind",
+      "de": "hinter",
+      "type": "Präposition",
+      "example": "The ball is behind the door."
+    },
+    {
+      "en": "to buy",
+      "de": "kaufen",
+      "type": "Verb",
+      "example": "Mum buys milk at the shop."
     }
   ],
   "days": {
-    "2026-12-10": {
-      "words": [
-        {
-          "en": "in front of",
-          "de": "vor",
-          "type": "Präposition",
-          "example": "Meet me in front of the school."
-        },
-        {
-          "en": "to hope",
-          "de": "hoffen",
-          "type": "Verb",
-          "example": "I hope you feel better soon."
-        },
-        {
-          "en": "to get up",
-          "de": "aufstehen",
-          "type": "Verb",
-          "example": "I get up at half past five."
-        },
-        {
-          "en": "subject",
-          "de": "das Schulfach",
-          "type": "Nomen",
-          "example": "My favourite subject is biology."
-        }
-      ],
-      "gestern": [
-        "die Oma",
-        "das Geschenk",
-        "aufräumen",
-        "das Gemüse"
-      ]
-    },
     "2026-12-11": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "langweilig",
         "freundlich",
         "die Schuhe"
+      ]
+    },
+    "2026-12-18": {
+      "words": [
+        {
+          "en": "to shout",
+          "de": "rufen, schreien",
+          "type": "Verb",
+          "example": "Don't shout in the classroom!"
+        },
+        {
+          "en": "birthday",
+          "de": "der Geburtstag",
+          "type": "Nomen",
+          "example": "When is your birthday?"
+        },
+        {
+          "en": "to practise",
+          "de": "üben",
+          "type": "Verb",
+          "example": "I practise the piano every day."
+        },
+        {
+          "en": "rain",
+          "de": "der Regen",
+          "type": "Nomen",
+          "example": "Take an umbrella, there's rain today."
+        }
+      ],
+      "gestern": [
+        "wieder, noch einmal",
+        "zusammen",
+        "der Bruder",
+        "nie"
       ]
     }
   }
