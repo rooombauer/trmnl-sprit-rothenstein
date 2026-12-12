@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-11T16:26:16Z",
-  "date": "2026-12-11",
+  "updated_at": "2026-12-12T11:11:34Z",
+  "date": "2026-12-12",
   "local": [
     {
-      "title": "Winzerla: Bürgerinitiative begrüßt Verzicht auf Neubau des Bürgerzentrums",
-      "teaser": "Die Sparpläne der Stadt Jena eröffnen aus Sicht der Initiative „Pro Goethe“ neue Chancen …",
+      "title": "Finanzlöcher und Schlaglöcher: Was Jena noch bauen kann",
+      "teaser": "Die Kassenlage ist schlecht.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Weihnachtsbaum in Jena stürzte in der Nacht um",
-      "teaser": "Der Weihnachtsbaum in Jena-Zwätzen lag am Freitagmorgen quer.",
+      "title": "Last-Minute-Tipps zum Jenaer Wochenende",
+      "teaser": "Sport für alle in Winzerla, Kunst im Stadtspeicher, eine Comic-Lesung, eine …",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Winzerla: Bürgerinitiative begrüßt Verzicht auf Neubau des Bürgerzentrums",
-      "teaser": "Die Sparpläne der Stadt Jena eröffnen aus Sicht der Initiative „Pro Goethe“ neue Chancen …",
+      "title": "Finanzlöcher und Schlaglöcher: Was Jena noch bauen kann",
+      "teaser": "Die Kassenlage ist schlecht.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Weihnachtsbaum in Jena stürzte in der Nacht um",
-      "teaser": "Der Weihnachtsbaum in Jena-Zwätzen lag am Freitagmorgen quer.",
+      "title": "Last-Minute-Tipps zum Jenaer Wochenende",
+      "teaser": "Sport für alle in Winzerla, Kunst im Stadtspeicher, eine Comic-Lesung, eine …",
       "source": "OTZ Jena"
     }
   ],
-  "joke": "Ich liebe Schuhe. Egal wie viele Kekse ich esse, sie passen immer.",
+  "joke": "Was hüpft von Eisscholle zu Eisscholle und ist schwarz-weiß? – Ein Springuin.",
   "jokes_by_day": {
-    "2026-12-11": "Ich liebe Schuhe. Egal wie viele Kekse ich esse, sie passen immer.",
     "2026-12-12": "Was hüpft von Eisscholle zu Eisscholle und ist schwarz-weiß? – Ein Springuin.",
     "2026-12-13": "Kommt ein Frosch in den Laden. Fragt der Verkäufer: „Was kann ich Ihnen geben?“ Sagt der Frosch: „Quark.“",
     "2026-12-14": "Was ist schwarz-weiß und sitzt auf der Schaukel? – Ein Schwinguin.",
     "2026-12-15": "Wie nennt man einen Matrosen, der sich nicht wäscht?\nMeerschweinchen",
     "2026-12-16": "Lehrer: \"Wer kann mir sechs Tiere nennen, die in Afrika leben?\"\nSchüler: \"Ein Löwe und fünf Zebras.\"",
     "2026-12-17": "Hans kann nicht Lügen! Wieso?\nHans ist schwindelfrei!",
-    "2026-12-18": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\""
+    "2026-12-18": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
+    "2026-12-19": "Warum ist ein Backofen wütend? Weil er auf 180 ist."
   },
   "source": "OTZ Jena · Witze: witzapi.de"
 }
