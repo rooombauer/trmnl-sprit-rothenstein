@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-14T09:31:30Z",
+  "updated_at": "2026-12-14T15:40:38Z",
   "date": "2026-12-14",
   "local": [
     {
-      "title": "Entsorgung rund um die Feiertag",
-      "teaser": "Aufgrund der Feiertage kommt es zu Verschiebungen der Abholtermine",
-      "source": "Stadt Jena"
+      "title": "Streetfood in Jena kehrt zurück – diesmal in der Weihnachtsedition",
+      "teaser": "Zwölf Anbieter, warme Getränke und weihnachtliche Musik: Das gibt es beim …",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Fällung der alten Rotbuche in der Neugasse",
-      "teaser": "Es besteht akute Gefahr vorm Umbrechend es Baumes",
-      "source": "Stadt Jena"
+      "title": "Peta-Protest in Jena: Weihnachtsgänse servieren Mensch zum Festmahl",
+      "teaser": "Peta hat in Jena mit einer Aktion gegen den Verzehr von Weihnachtsgänsen protestiert.",
+      "source": "MDR Thüringen"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Entsorgung rund um die Feiertag",
-      "teaser": "Aufgrund der Feiertage kommt es zu Verschiebungen der Abholtermine",
-      "source": "Stadt Jena"
+      "title": "Streetfood in Jena kehrt zurück – diesmal in der Weihnachtsedition",
+      "teaser": "Zwölf Anbieter, warme Getränke und weihnachtliche Musik: Das gibt es beim …",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Fällung der alten Rotbuche in der Neugasse",
-      "teaser": "Es besteht akute Gefahr vorm Umbrechend es Baumes",
-      "source": "Stadt Jena"
+      "title": "Peta-Protest in Jena: Weihnachtsgänse servieren Mensch zum Festmahl",
+      "teaser": "Peta hat in Jena mit einer Aktion gegen den Verzehr von Weihnachtsgänsen protestiert.",
+      "source": "MDR Thüringen"
     }
   ],
   "joke": "Was ist schwarz-weiß und sitzt auf der Schaukel? – Ein Schwinguin.",
@@ -37,5 +37,5 @@
     "2026-12-20": "Treffen sich zwei Deutschlehrer am Strand. „Genitiv ins Wasser!“ – „Wieso, ist es Dativ?“",
     "2026-12-21": "Alle schlafen, einer spricht, sowas nennt man Unterricht."
   },
-  "source": "Stadt Jena · Witze: witzapi.de"
+  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
 }
