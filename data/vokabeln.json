@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-15T20:20:58Z",
-  "date": "2026-12-15",
+  "updated_at": "2026-12-16T09:30:32Z",
+  "date": "2026-12-16",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "to cook",
-      "de": "kochen",
-      "type": "Verb",
-      "example": "Dad cooks spaghetti on Fridays."
-    },
-    {
-      "en": "Hurry up!",
-      "de": "Beeil dich!",
-      "type": "Redewendung",
-      "example": "Hurry up, we're late!"
-    },
-    {
-      "en": "match",
-      "de": "das Spiel",
-      "type": "Nomen",
-      "example": "The match starts at three."
-    },
-    {
-      "en": "favourite",
-      "de": "Lieblings-",
+      "en": "funny",
+      "de": "lustig",
       "type": "Adjektiv",
-      "example": "What's your favourite colour?"
+      "example": "The film was really funny."
+    },
+    {
+      "en": "boring",
+      "de": "langweilig",
+      "type": "Adjektiv",
+      "example": "Rainy Sundays are boring."
+    },
+    {
+      "en": "friendly",
+      "de": "freundlich",
+      "type": "Adjektiv",
+      "example": "Our neighbours are friendly."
+    },
+    {
+      "en": "shoes",
+      "de": "die Schuhe",
+      "type": "Nomen",
+      "example": "Take off your shoes, please."
     }
   ],
   "days": {
-    "2026-12-15": {
-      "words": [
-        {
-          "en": "to cook",
-          "de": "kochen",
-          "type": "Verb",
-          "example": "Dad cooks spaghetti on Fridays."
-        },
-        {
-          "en": "Hurry up!",
-          "de": "Beeil dich!",
-          "type": "Redewendung",
-          "example": "Hurry up, we're late!"
-        },
-        {
-          "en": "match",
-          "de": "das Spiel",
-          "type": "Nomen",
-          "example": "The match starts at three."
-        },
-        {
-          "en": "favourite",
-          "de": "Lieblings-",
-          "type": "Adjektiv",
-          "example": "What's your favourite colour?"
-        }
-      ],
-      "gestern": [
-        "die Schwester",
-        "neben",
-        "zwischen",
-        "ins Bett gehen"
-      ]
-    },
     "2026-12-16": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "ausleihen",
         "beschäftigt",
         "teilen"
+      ]
+    },
+    "2026-12-23": {
+      "words": [
+        {
+          "en": "to laugh",
+          "de": "lachen",
+          "type": "Verb",
+          "example": "We laugh at his jokes."
+        },
+        {
+          "en": "pencil case",
+          "de": "das Federmäppchen",
+          "type": "Nomen",
+          "example": "Can I borrow a pen from your pencil case?"
+        },
+        {
+          "en": "fork",
+          "de": "die Gabel",
+          "type": "Nomen",
+          "example": "Put the fork on the left."
+        },
+        {
+          "en": "early",
+          "de": "früh",
+          "type": "Adjektiv",
+          "example": "We have an early start today."
+        }
+      ],
+      "gestern": [
+        "das Geld",
+        "gewinnen",
+        "das Messer",
+        "Gut gemacht!"
       ]
     }
   }
