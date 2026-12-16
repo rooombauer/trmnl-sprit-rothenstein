@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T14:12:25Z",
-  "updated_local": "16.12. 15:12",
+  "updated_at": "2026-12-16T16:59:08Z",
+  "updated_local": "16.12. 17:59",
   "location": "Rothenstein",
   "radius_km": 10,
   "stations": [
@@ -10,7 +10,7 @@
       "street": "Stadtrodaer Straße 102",
       "place": "Jena",
       "dist": "3,4 km",
-      "price_main": "1,82",
+      "price_main": "1,81",
       "price_sup": "9",
       "open": true,
       "cheapest": false
@@ -32,7 +32,7 @@
       "street": "Am Heerweg 33",
       "place": "Kahla",
       "dist": "4,8 km",
-      "price_main": "1,82",
+      "price_main": "1,81",
       "price_sup": "9",
       "open": true,
       "cheapest": false
@@ -101,7 +101,7 @@
         "x": 158.1,
         "y": 67.6,
         "brand": "ARAL",
-        "price_main": "1,82",
+        "price_main": "1,81",
         "price_sup": "9",
         "anchor": "start",
         "lx": 167.1,
