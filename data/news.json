@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-18T00:39:58Z",
+  "updated_at": "2026-12-18T06:38:18Z",
   "date": "2026-12-18",
   "local": [
     {
-      "title": "Fest der Familie? Nicht für Elisabeth! Weihnachten nach vier Jahren im Jenaer Kinderheim",
-      "teaser": "Elisabeth Roth ist ein ehemaliges Heimkind aus Jena.",
+      "title": "„Was zwischen den zwei Bäumen wächst, gehört dir“: Aus dem Acker hinter dem Friedhof wird eine besondere Wiese",
+      "teaser": "In Oßmaritz wird ein Acker zu einer Streuobstwiese umgestaltet.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Tipps zur Weihnachtszeit gegen die Einsamkeit",
-      "teaser": "Die Stadt Jena gibt Tipps für alle, die sich zu Weihnachten und zum Jahreswechsel …",
-      "source": "Stadt Jena"
+      "title": "In Jena werden 555 Weihnachtswünsche erfüllt",
+      "teaser": "Die Bürgerstiftung meldet eine erfolgreiche Spendenaktion.",
+      "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Fest der Familie? Nicht für Elisabeth! Weihnachten nach vier Jahren im Jenaer Kinderheim",
-      "teaser": "Elisabeth Roth ist ein ehemaliges Heimkind aus Jena.",
+      "title": "„Was zwischen den zwei Bäumen wächst, gehört dir“: Aus dem Acker hinter dem Friedhof wird eine besondere Wiese",
+      "teaser": "In Oßmaritz wird ein Acker zu einer Streuobstwiese umgestaltet.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Tipps zur Weihnachtszeit gegen die Einsamkeit",
-      "teaser": "Die Stadt Jena gibt Tipps für alle, die sich zu Weihnachten und zum Jahreswechsel …",
-      "source": "Stadt Jena"
+      "title": "In Jena werden 555 Weihnachtswünsche erfüllt",
+      "teaser": "Die Bürgerstiftung meldet eine erfolgreiche Spendenaktion.",
+      "source": "OTZ Jena"
     }
   ],
   "joke": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
@@ -37,5 +37,5 @@
     "2026-12-24": "Ich esse nicht jede Sorte Chips. Ich bin da sehr pringelig.",
     "2026-12-25": "Lehrer weckt schlafenden Schüler: \"Junger Mann, das ist wohl kaum der richtige Platz zum Schlafen!\"\nSchüler: \"Es geht schon, wenn Sie nur etwas leiser sprechen könnten?\""
   },
-  "source": "OTZ Jena, Stadt Jena · Witze: witzapi.de"
+  "source": "OTZ Jena · Witze: witzapi.de"
 }
