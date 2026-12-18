@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-17T07:19:28Z",
-  "date": "2026-12-17",
+  "updated_at": "2026-12-18T00:39:58Z",
+  "date": "2026-12-18",
   "local": [
     {
-      "title": "Sie wollen den Menschen in Jena ein „Glänzen in die Augen zaubern“, die in der Weihnachtszeit alleine sind",
-      "teaser": "Erstmals wird es in Lobeda-Ost ein „Klangvolles Adventscafé“ geben.",
+      "title": "Fest der Familie? Nicht für Elisabeth! Weihnachten nach vier Jahren im Jenaer Kinderheim",
+      "teaser": "Elisabeth Roth ist ein ehemaliges Heimkind aus Jena.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Diese Platzierung holte eine 16-Jährige aus Maua (Jena) bei der Fitness-Weltmeisterschaft in Glasgow",
-      "teaser": "Annabelle Baum trat zum ersten Mal bei der Weltmeisterschaft der funktionellen Fitness an.",
-      "source": "OTZ Jena"
+      "title": "Tipps zur Weihnachtszeit gegen die Einsamkeit",
+      "teaser": "Die Stadt Jena gibt Tipps für alle, die sich zu Weihnachten und zum Jahreswechsel …",
+      "source": "Stadt Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Sie wollen den Menschen in Jena ein „Glänzen in die Augen zaubern“, die in der Weihnachtszeit alleine sind",
-      "teaser": "Erstmals wird es in Lobeda-Ost ein „Klangvolles Adventscafé“ geben.",
+      "title": "Fest der Familie? Nicht für Elisabeth! Weihnachten nach vier Jahren im Jenaer Kinderheim",
+      "teaser": "Elisabeth Roth ist ein ehemaliges Heimkind aus Jena.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Diese Platzierung holte eine 16-Jährige aus Maua (Jena) bei der Fitness-Weltmeisterschaft in Glasgow",
-      "teaser": "Annabelle Baum trat zum ersten Mal bei der Weltmeisterschaft der funktionellen Fitness an.",
-      "source": "OTZ Jena"
+      "title": "Tipps zur Weihnachtszeit gegen die Einsamkeit",
+      "teaser": "Die Stadt Jena gibt Tipps für alle, die sich zu Weihnachten und zum Jahreswechsel …",
+      "source": "Stadt Jena"
     }
   ],
-  "joke": "Hans kann nicht Lügen! Wieso?\nHans ist schwindelfrei!",
+  "joke": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
   "jokes_by_day": {
-    "2026-12-17": "Hans kann nicht Lügen! Wieso?\nHans ist schwindelfrei!",
     "2026-12-18": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
     "2026-12-19": "Warum ist ein Backofen wütend? Weil er auf 180 ist.",
     "2026-12-20": "Treffen sich zwei Deutschlehrer am Strand. „Genitiv ins Wasser!“ – „Wieso, ist es Dativ?“",
     "2026-12-21": "Alle schlafen, einer spricht, sowas nennt man Unterricht.",
     "2026-12-22": "Ich habe beim Metzger angerufen, aber da ging kein Schwein dran.",
     "2026-12-23": "Warum war der Fisch so nervig?\nEr ist ein Stör.",
-    "2026-12-24": "Ich esse nicht jede Sorte Chips. Ich bin da sehr pringelig."
+    "2026-12-24": "Ich esse nicht jede Sorte Chips. Ich bin da sehr pringelig.",
+    "2026-12-25": "Lehrer weckt schlafenden Schüler: \"Junger Mann, das ist wohl kaum der richtige Platz zum Schlafen!\"\nSchüler: \"Es geht schon, wenn Sie nur etwas leiser sprechen könnten?\""
   },
-  "source": "OTZ Jena · Witze: witzapi.de"
+  "source": "OTZ Jena, Stadt Jena · Witze: witzapi.de"
 }
