@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-18T06:38:12Z",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19T00:39:31Z",
+  "date": "2026-12-19",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "to shout",
-      "de": "rufen, schreien",
-      "type": "Verb",
-      "example": "Don't shout in the classroom!"
+      "en": "difficult",
+      "de": "schwierig",
+      "type": "Adjektiv",
+      "example": "This task is difficult."
     },
     {
-      "en": "birthday",
-      "de": "der Geburtstag",
+      "en": "idea",
+      "de": "die Idee",
       "type": "Nomen",
-      "example": "When is your birthday?"
+      "example": "That's a great idea!"
     },
     {
-      "en": "to practise",
-      "de": "üben",
-      "type": "Verb",
-      "example": "I practise the piano every day."
-    },
-    {
-      "en": "rain",
-      "de": "der Regen",
+      "en": "aunt",
+      "de": "die Tante",
       "type": "Nomen",
-      "example": "Take an umbrella, there's rain today."
+      "example": "My aunt makes the best cake."
+    },
+    {
+      "en": "pet",
+      "de": "das Haustier",
+      "type": "Nomen",
+      "example": "Have you got a pet?"
     }
   ],
   "days": {
-    "2026-12-18": {
-      "words": [
-        {
-          "en": "to shout",
-          "de": "rufen, schreien",
-          "type": "Verb",
-          "example": "Don't shout in the classroom!"
-        },
-        {
-          "en": "birthday",
-          "de": "der Geburtstag",
-          "type": "Nomen",
-          "example": "When is your birthday?"
-        },
-        {
-          "en": "to practise",
-          "de": "üben",
-          "type": "Verb",
-          "example": "I practise the piano every day."
-        },
-        {
-          "en": "rain",
-          "de": "der Regen",
-          "type": "Nomen",
-          "example": "Take an umbrella, there's rain today."
-        }
-      ],
-      "gestern": [
-        "wieder, noch einmal",
-        "zusammen",
-        "der Bruder",
-        "nie"
-      ]
-    },
     "2026-12-19": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "das Geschäft",
         "das Brot",
         "füttern"
+      ]
+    },
+    "2026-12-26": {
+      "words": [
+        {
+          "en": "dirty",
+          "de": "schmutzig",
+          "type": "Adjektiv",
+          "example": "Your shoes are dirty."
+        },
+        {
+          "en": "to forget",
+          "de": "vergessen",
+          "type": "Verb",
+          "example": "Don't forget your lunch box!"
+        },
+        {
+          "en": "to find",
+          "de": "finden",
+          "type": "Verb",
+          "example": "I can't find my keys."
+        },
+        {
+          "en": "to learn",
+          "de": "lernen",
+          "type": "Verb",
+          "example": "We learn new words every day."
+        }
+      ],
+      "gestern": [
+        "normalerweise",
+        "die Erdbeere",
+        "der Schrank",
+        "verstehen"
       ]
     }
   }

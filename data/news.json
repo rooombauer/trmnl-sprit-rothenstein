@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-18T06:38:18Z",
-  "date": "2026-12-18",
+  "updated_at": "2026-12-19T00:39:35Z",
+  "date": "2026-12-19",
   "local": [
     {
-      "title": "„Was zwischen den zwei Bäumen wächst, gehört dir“: Aus dem Acker hinter dem Friedhof wird eine besondere Wiese",
-      "teaser": "In Oßmaritz wird ein Acker zu einer Streuobstwiese umgestaltet.",
+      "title": "Famoses Finale: Großes Weihnachtssingen in Jena sendet Friedensbotschaft",
+      "teaser": "In der Fußballarena in Jena stimmen sich 13.500 Besucher auf die Festtage ein.",
       "source": "OTZ Jena"
     },
     {
-      "title": "In Jena werden 555 Weihnachtswünsche erfüllt",
-      "teaser": "Die Bürgerstiftung meldet eine erfolgreiche Spendenaktion.",
-      "source": "OTZ Jena"
+      "title": "Toilette mit Aufwärtsspülung im Bergwerk Kamsdorf",
+      "teaser": "Die lange Bergbautradition in Ostthüringen lässt sich in Schaugrotten und …",
+      "source": "MDR Thüringen"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "„Was zwischen den zwei Bäumen wächst, gehört dir“: Aus dem Acker hinter dem Friedhof wird eine besondere Wiese",
-      "teaser": "In Oßmaritz wird ein Acker zu einer Streuobstwiese umgestaltet.",
+      "title": "Famoses Finale: Großes Weihnachtssingen in Jena sendet Friedensbotschaft",
+      "teaser": "In der Fußballarena in Jena stimmen sich 13.500 Besucher auf die Festtage ein.",
       "source": "OTZ Jena"
     },
     {
-      "title": "In Jena werden 555 Weihnachtswünsche erfüllt",
-      "teaser": "Die Bürgerstiftung meldet eine erfolgreiche Spendenaktion.",
-      "source": "OTZ Jena"
+      "title": "Toilette mit Aufwärtsspülung im Bergwerk Kamsdorf",
+      "teaser": "Die lange Bergbautradition in Ostthüringen lässt sich in Schaugrotten und …",
+      "source": "MDR Thüringen"
     }
   ],
-  "joke": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
+  "joke": "Warum ist ein Backofen wütend? Weil er auf 180 ist.",
   "jokes_by_day": {
-    "2026-12-18": "Lehrer: \"Wo wurde der Friedensvertrag von 1918 unterschrieben?\"\nSchüler: \"Unten rechts?\"",
     "2026-12-19": "Warum ist ein Backofen wütend? Weil er auf 180 ist.",
     "2026-12-20": "Treffen sich zwei Deutschlehrer am Strand. „Genitiv ins Wasser!“ – „Wieso, ist es Dativ?“",
     "2026-12-21": "Alle schlafen, einer spricht, sowas nennt man Unterricht.",
     "2026-12-22": "Ich habe beim Metzger angerufen, aber da ging kein Schwein dran.",
     "2026-12-23": "Warum war der Fisch so nervig?\nEr ist ein Stör.",
     "2026-12-24": "Ich esse nicht jede Sorte Chips. Ich bin da sehr pringelig.",
-    "2026-12-25": "Lehrer weckt schlafenden Schüler: \"Junger Mann, das ist wohl kaum der richtige Platz zum Schlafen!\"\nSchüler: \"Es geht schon, wenn Sie nur etwas leiser sprechen könnten?\""
+    "2026-12-25": "Lehrer weckt schlafenden Schüler: \"Junger Mann, das ist wohl kaum der richtige Platz zum Schlafen!\"\nSchüler: \"Es geht schon, wenn Sie nur etwas leiser sprechen könnten?\"",
+    "2026-12-26": "Lehrer: \"Wörter, die mit un- anfangen, bedeuten immer etwas Schlechtes, wie z.B.: unzufrieden oder unangenehm. Fällt euch noch ein Beispiel ein?\nSchüler: \"Unterricht.\""
   },
-  "source": "OTZ Jena · Witze: witzapi.de"
+  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
 }
