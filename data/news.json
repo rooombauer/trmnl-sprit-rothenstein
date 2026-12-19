@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-19T06:15:11Z",
-  "date": "2026-12-19",
+  "updated_at": "2026-12-19T23:53:52Z",
+  "date": "2026-12-20",
   "local": [
     {
-      "title": "Wenn die Trennung eskaliert: Warum diese Kinder Weihnachten im Heim verbringen",
-      "teaser": "Eine Recherche über Jugendamt, Inobhutnahme und Elternkonflikte: Was Kindern widerfahren …",
+      "title": "Weniger Sorgen, mehr innere Kraft: Was eine Kita in Jena mit den Eltern der Kinder macht",
+      "teaser": "Ein Programm unterstützt Eltern dabei, die seelische Gesundheit ihrer Kinder zu stärken.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Zwischen den Jahren: Diese Ämter in Jena sind dicht",
-      "teaser": "In Jena ändern sich über die Feiertage die Öffnungszeiten der Behörden.",
+      "title": "Schnee an Heiligabend: Gibt es Hoffnung auf das Weihnachtswunder in Jena?",
+      "teaser": "Weiße Weihnachten in Jena bleiben ein Traum - oder gibt es doch noch Hoffnung?",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Wenn die Trennung eskaliert: Warum diese Kinder Weihnachten im Heim verbringen",
-      "teaser": "Eine Recherche über Jugendamt, Inobhutnahme und Elternkonflikte: Was Kindern widerfahren …",
+      "title": "Weniger Sorgen, mehr innere Kraft: Was eine Kita in Jena mit den Eltern der Kinder macht",
+      "teaser": "Ein Programm unterstützt Eltern dabei, die seelische Gesundheit ihrer Kinder zu stärken.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Zwischen den Jahren: Diese Ämter in Jena sind dicht",
-      "teaser": "In Jena ändern sich über die Feiertage die Öffnungszeiten der Behörden.",
+      "title": "Schnee an Heiligabend: Gibt es Hoffnung auf das Weihnachtswunder in Jena?",
+      "teaser": "Weiße Weihnachten in Jena bleiben ein Traum - oder gibt es doch noch Hoffnung?",
       "source": "OTZ Jena"
     }
   ],
-  "joke": "Warum ist ein Backofen wütend? Weil er auf 180 ist.",
+  "joke": "Treffen sich zwei Deutschlehrer am Strand. „Genitiv ins Wasser!“ – „Wieso, ist es Dativ?“",
   "jokes_by_day": {
-    "2026-12-19": "Warum ist ein Backofen wütend? Weil er auf 180 ist.",
     "2026-12-20": "Treffen sich zwei Deutschlehrer am Strand. „Genitiv ins Wasser!“ – „Wieso, ist es Dativ?“",
     "2026-12-21": "Alle schlafen, einer spricht, sowas nennt man Unterricht.",
     "2026-12-22": "Ich habe beim Metzger angerufen, aber da ging kein Schwein dran.",
     "2026-12-23": "Warum war der Fisch so nervig?\nEr ist ein Stör.",
     "2026-12-24": "Ich esse nicht jede Sorte Chips. Ich bin da sehr pringelig.",
     "2026-12-25": "Lehrer weckt schlafenden Schüler: \"Junger Mann, das ist wohl kaum der richtige Platz zum Schlafen!\"\nSchüler: \"Es geht schon, wenn Sie nur etwas leiser sprechen könnten?\"",
-    "2026-12-26": "Lehrer: \"Wörter, die mit un- anfangen, bedeuten immer etwas Schlechtes, wie z.B.: unzufrieden oder unangenehm. Fällt euch noch ein Beispiel ein?\nSchüler: \"Unterricht.\""
+    "2026-12-26": "Lehrer: \"Wörter, die mit un- anfangen, bedeuten immer etwas Schlechtes, wie z.B.: unzufrieden oder unangenehm. Fällt euch noch ein Beispiel ein?\nSchüler: \"Unterricht.\"",
+    "2026-12-27": "Was ist klein, grün und sieht aus wie ein Drei-Eck? Ein kleines grünes Drei-Eck."
   },
   "source": "OTZ Jena · Witze: witzapi.de"
 }
