@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-23T01:26:31Z",
+  "updated_at": "2026-12-23T07:17:01Z",
   "date": "2026-12-23",
   "local": [
     {
-      "title": "Mehr als nur Fußball: Jenaer Verein hofft auf einen Kunstrasenplatz",
-      "teaser": "Neben dem verlängerten Pachtvertrag soll nun auch der Kunstrasenplatz im Wirtschaftsplan …",
+      "title": "So war der Weihnachtsmarkt in Jena: steigende Kosten erschweren kostenfreie Organisation",
+      "teaser": "Jenakultur blickt auf vier Wochen Weihnachtsmarkt in Jena zurück.",
       "source": "OTZ Jena"
     },
     {
-      "title": "„Kinder und Haustiere fernhalten“: Was in diesen Boxen in Jena enthalten ist?",
-      "teaser": "In Jenas Innenstadt finden sich in der Rathausgasse und am Markt Ratten-Köderboxen.",
-      "source": "OTZ Jena"
+      "title": "Tschernobyl-Verein Jena verzichtet auf Weihnachtsfahrt",
+      "teaser": "Seit über 30 Jahren organisiert der Verein \"Hilfe für die Kinder in Tschernobyl in Jena\" …",
+      "source": "MDR Thüringen"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Mehr als nur Fußball: Jenaer Verein hofft auf einen Kunstrasenplatz",
-      "teaser": "Neben dem verlängerten Pachtvertrag soll nun auch der Kunstrasenplatz im Wirtschaftsplan …",
+      "title": "So war der Weihnachtsmarkt in Jena: steigende Kosten erschweren kostenfreie Organisation",
+      "teaser": "Jenakultur blickt auf vier Wochen Weihnachtsmarkt in Jena zurück.",
       "source": "OTZ Jena"
     },
     {
-      "title": "„Kinder und Haustiere fernhalten“: Was in diesen Boxen in Jena enthalten ist?",
-      "teaser": "In Jenas Innenstadt finden sich in der Rathausgasse und am Markt Ratten-Köderboxen.",
-      "source": "OTZ Jena"
+      "title": "Tschernobyl-Verein Jena verzichtet auf Weihnachtsfahrt",
+      "teaser": "Seit über 30 Jahren organisiert der Verein \"Hilfe für die Kinder in Tschernobyl in Jena\" …",
+      "source": "MDR Thüringen"
     }
   ],
   "joke": "Warum war der Fisch so nervig?\nEr ist ein Stör.",
@@ -37,5 +37,5 @@
     "2026-12-29": "Mathelehrer: \"Was ist die Hälfte von 637 Kilo?\"\nSchüler: \"637 Pfund.\"",
     "2026-12-30": "„Ich hab jetzt schon tagelang nicht mehr geschlafen“ – „Bist du da nicht total am Ende?“ – „Nein, nachts schlaf ich ja gut.“"
   },
-  "source": "OTZ Jena · Witze: witzapi.de"
+  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
 }
