@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-22T07:34:32Z",
-  "date": "2026-12-22",
+  "updated_at": "2026-12-23T01:26:25Z",
+  "date": "2026-12-23",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "money",
-      "de": "das Geld",
-      "type": "Nomen",
-      "example": "I save my money for a new game."
-    },
-    {
-      "en": "to win",
-      "de": "gewinnen",
+      "en": "to laugh",
+      "de": "lachen",
       "type": "Verb",
-      "example": "I hope we win the game."
+      "example": "We laugh at his jokes."
     },
     {
-      "en": "knife",
-      "de": "das Messer",
+      "en": "pencil case",
+      "de": "das Federmäppchen",
       "type": "Nomen",
-      "example": "Be careful with the knife!"
+      "example": "Can I borrow a pen from your pencil case?"
     },
     {
-      "en": "Well done!",
-      "de": "Gut gemacht!",
-      "type": "Redewendung",
-      "example": "Well done, that's correct!"
+      "en": "fork",
+      "de": "die Gabel",
+      "type": "Nomen",
+      "example": "Put the fork on the left."
+    },
+    {
+      "en": "early",
+      "de": "früh",
+      "type": "Adjektiv",
+      "example": "We have an early start today."
     }
   ],
   "days": {
-    "2026-12-22": {
-      "words": [
-        {
-          "en": "money",
-          "de": "das Geld",
-          "type": "Nomen",
-          "example": "I save my money for a new game."
-        },
-        {
-          "en": "to win",
-          "de": "gewinnen",
-          "type": "Verb",
-          "example": "I hope we win the game."
-        },
-        {
-          "en": "knife",
-          "de": "das Messer",
-          "type": "Nomen",
-          "example": "Be careful with the knife!"
-        },
-        {
-          "en": "Well done!",
-          "de": "Gut gemacht!",
-          "type": "Redewendung",
-          "example": "Well done, that's correct!"
-        }
-      ],
-      "gestern": [
-        "die Bücherei",
-        "ausleihen",
-        "beschäftigt",
-        "teilen"
-      ]
-    },
     "2026-12-23": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "traurig",
         "das Wetter",
         "der Freund / die Freundin"
+      ]
+    },
+    "2026-12-30": {
+      "words": [
+        {
+          "en": "town",
+          "de": "die Stadt",
+          "type": "Nomen",
+          "example": "Kahla is a small town."
+        },
+        {
+          "en": "school bag",
+          "de": "die Schultasche",
+          "type": "Nomen",
+          "example": "My school bag is very heavy today."
+        },
+        {
+          "en": "happy",
+          "de": "glücklich, froh",
+          "type": "Adjektiv",
+          "example": "I'm happy because it's Friday."
+        },
+        {
+          "en": "yesterday",
+          "de": "gestern",
+          "type": "Adverb",
+          "example": "Yesterday it rained all day."
+        }
+      ],
+      "gestern": [
+        "zeigen",
+        "helfen",
+        "die Bushaltestelle",
+        "die Pause"
       ]
     }
   }
