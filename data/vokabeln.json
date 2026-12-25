@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-24T07:27:33Z",
-  "date": "2026-12-24",
+  "updated_at": "2026-12-25T01:22:30Z",
+  "date": "2026-12-25",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "under",
-      "de": "unter",
-      "type": "Präposition",
-      "example": "The cat is under the table."
+      "en": "usually",
+      "de": "normalerweise",
+      "type": "Adverb",
+      "example": "I usually have toast for breakfast."
     },
     {
-      "en": "shop",
-      "de": "das Geschäft",
+      "en": "strawberry",
+      "de": "die Erdbeere",
       "type": "Nomen",
-      "example": "The shop opens at eight."
+      "example": "Strawberries are my favourite fruit."
     },
     {
-      "en": "bread",
-      "de": "das Brot",
+      "en": "cupboard",
+      "de": "der Schrank",
       "type": "Nomen",
-      "example": "Can you pass me the bread, please?"
+      "example": "The cups are in the cupboard."
     },
     {
-      "en": "to feed",
-      "de": "füttern",
+      "en": "to understand",
+      "de": "verstehen",
       "type": "Verb",
-      "example": "I feed the cat every morning."
+      "example": "Sorry, I don't understand."
     }
   ],
   "days": {
-    "2026-12-24": {
-      "words": [
-        {
-          "en": "under",
-          "de": "unter",
-          "type": "Präposition",
-          "example": "The cat is under the table."
-        },
-        {
-          "en": "shop",
-          "de": "das Geschäft",
-          "type": "Nomen",
-          "example": "The shop opens at eight."
-        },
-        {
-          "en": "bread",
-          "de": "das Brot",
-          "type": "Nomen",
-          "example": "Can you pass me the bread, please?"
-        },
-        {
-          "en": "to feed",
-          "de": "füttern",
-          "type": "Verb",
-          "example": "I feed the cat every morning."
-        }
-      ],
-      "gestern": [
-        "lachen",
-        "das Federmäppchen",
-        "die Gabel",
-        "früh"
-      ]
-    },
     "2026-12-25": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "die Schultasche",
         "glücklich, froh",
         "gestern"
+      ]
+    },
+    "2027-01-01": {
+      "words": [
+        {
+          "en": "answer",
+          "de": "die Antwort",
+          "type": "Nomen",
+          "example": "I know the answer!"
+        },
+        {
+          "en": "tired",
+          "de": "müde",
+          "type": "Adjektiv",
+          "example": "I'm tired in the morning."
+        },
+        {
+          "en": "dangerous",
+          "de": "gefährlich",
+          "type": "Adjektiv",
+          "example": "Sharks can be dangerous."
+        },
+        {
+          "en": "bike",
+          "de": "das Fahrrad",
+          "type": "Nomen",
+          "example": "I go to school by bike."
+        }
+      ],
+      "gestern": [
+        "das Klassenzimmer",
+        "mutig",
+        "der Stundenplan",
+        "die Mannschaft"
       ]
     }
   }
