@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-25T07:41:13Z",
-  "date": "2026-12-25",
+  "updated_at": "2026-12-26T01:14:18Z",
+  "date": "2026-12-26",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "usually",
-      "de": "normalerweise",
-      "type": "Adverb",
-      "example": "I usually have toast for breakfast."
+      "en": "dirty",
+      "de": "schmutzig",
+      "type": "Adjektiv",
+      "example": "Your shoes are dirty."
     },
     {
-      "en": "strawberry",
-      "de": "die Erdbeere",
-      "type": "Nomen",
-      "example": "Strawberries are my favourite fruit."
-    },
-    {
-      "en": "cupboard",
-      "de": "der Schrank",
-      "type": "Nomen",
-      "example": "The cups are in the cupboard."
-    },
-    {
-      "en": "to understand",
-      "de": "verstehen",
+      "en": "to forget",
+      "de": "vergessen",
       "type": "Verb",
-      "example": "Sorry, I don't understand."
+      "example": "Don't forget your lunch box!"
+    },
+    {
+      "en": "to find",
+      "de": "finden",
+      "type": "Verb",
+      "example": "I can't find my keys."
+    },
+    {
+      "en": "to learn",
+      "de": "lernen",
+      "type": "Verb",
+      "example": "We learn new words every day."
     }
   ],
   "days": {
-    "2026-12-25": {
-      "words": [
-        {
-          "en": "usually",
-          "de": "normalerweise",
-          "type": "Adverb",
-          "example": "I usually have toast for breakfast."
-        },
-        {
-          "en": "strawberry",
-          "de": "die Erdbeere",
-          "type": "Nomen",
-          "example": "Strawberries are my favourite fruit."
-        },
-        {
-          "en": "cupboard",
-          "de": "der Schrank",
-          "type": "Nomen",
-          "example": "The cups are in the cupboard."
-        },
-        {
-          "en": "to understand",
-          "de": "verstehen",
-          "type": "Verb",
-          "example": "Sorry, I don't understand."
-        }
-      ],
-      "gestern": [
-        "unter",
-        "das Geschäft",
-        "das Brot",
-        "füttern"
-      ]
-    },
     "2026-12-26": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "mutig",
         "der Stundenplan",
         "die Mannschaft"
+      ]
+    },
+    "2027-01-02": {
+      "words": [
+        {
+          "en": "to climb",
+          "de": "klettern",
+          "type": "Verb",
+          "example": "The cat climbs the tree."
+        },
+        {
+          "en": "cold",
+          "de": "kalt",
+          "type": "Adjektiv",
+          "example": "The water is too cold for swimming."
+        },
+        {
+          "en": "late",
+          "de": "spät",
+          "type": "Adjektiv",
+          "example": "Sorry, I'm late!"
+        },
+        {
+          "en": "to lose",
+          "de": "verlieren",
+          "type": "Verb",
+          "example": "It's okay to lose sometimes."
+        }
+      ],
+      "gestern": [
+        "die Antwort",
+        "müde",
+        "gefährlich",
+        "das Fahrrad"
       ]
     }
   }
