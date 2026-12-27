@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T10:05:55Z",
-  "updated_local": "27.12. 11:05",
+  "updated_at": "2026-12-27T12:58:19Z",
+  "updated_local": "27.12. 13:58",
   "location": "Rothenstein",
   "radius_km": 10,
   "stations": [
@@ -10,7 +10,7 @@
       "street": "Stadtrodaer Straße 102",
       "place": "Jena",
       "dist": "3,4 km",
-      "price_main": "1,83",
+      "price_main": "2,00",
       "price_sup": "9",
       "open": true,
       "cheapest": false
@@ -21,7 +21,7 @@
       "street": "Rudolstädter Str. 89",
       "place": "Jena",
       "dist": "4,2 km",
-      "price_main": "1,79",
+      "price_main": "1,96",
       "price_sup": "9",
       "open": true,
       "cheapest": true
@@ -32,7 +32,7 @@
       "street": "Am Heerweg 33",
       "place": "Kahla",
       "dist": "4,8 km",
-      "price_main": "1,83",
+      "price_main": "2,00",
       "price_sup": "9",
       "open": true,
       "cheapest": false
@@ -43,7 +43,7 @@
       "street": "Goeschwitzer Str. 1",
       "place": "Jena",
       "dist": "5,4 km",
-      "price_main": "1,80",
+      "price_main": "1,97",
       "price_sup": "9",
       "open": true,
       "cheapest": false
@@ -81,7 +81,7 @@
         "x": 144.1,
         "y": 89.5,
         "brand": "Shell",
-        "price_main": "1,83",
+        "price_main": "1,97",
         "price_sup": "9",
         "anchor": "end",
         "lx": 135.1,
@@ -91,21 +91,21 @@
         "x": 158.1,
         "y": 67.6,
         "brand": "ARAL",
-        "price_main": "1,83",
+        "price_main": "2,00",
         "price_sup": "9",
         "anchor": "start",
         "lx": 167.1,
         "ly": 72.6
       },
       {
-        "x": 227.9,
-        "y": 24.3,
-        "brand": "LEO",
-        "price_main": "1,83",
+        "x": 139.2,
+        "y": 26.1,
+        "brand": "TotalEnergies",
+        "price_main": "2,00",
         "price_sup": "9",
         "anchor": "start",
-        "lx": 236.9,
-        "ly": 29.3
+        "lx": 148.2,
+        "ly": 31.1
       }
     ]
   },
