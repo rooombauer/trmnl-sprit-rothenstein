@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-28T01:13:54Z",
+  "updated_at": "2026-12-28T08:10:37Z",
   "date": "2026-12-28",
   "local": [
     {
-      "title": "„Es geht so viel verloren“: Das Geburtshaus Jena schließt die Türen für immer",
-      "teaser": "Fast drei Jahrzehnte konnten Frauen im Jenaer Geburtshaus ihre Kinder außerklinisch zur …",
+      "title": "Neuer Ginkgo nach umstrittener Fällung in Jena – doch eine Unsicherheit bleibt",
+      "teaser": "In Jena wurde ein neuer Ginkgo vor der Goethe-Apotheke gepflanzt.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Altes Autohaus in Zöllnitz wird zur Partylocation: „Da geht noch mehr“",
-      "teaser": "Gute Musik, viel Spaß und gute Laune: Eine ungenutzte Immobilie wird zwischen den …",
-      "source": "OTZ Jena"
+      "title": "Basketball: Science City Jena feiert gegen Oldenburg dritten Saisonsieg",
+      "teaser": "Die Basketballer von Science City Jena haben ihre Durststrecke beendet.",
+      "source": "MDR Thüringen"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "„Es geht so viel verloren“: Das Geburtshaus Jena schließt die Türen für immer",
-      "teaser": "Fast drei Jahrzehnte konnten Frauen im Jenaer Geburtshaus ihre Kinder außerklinisch zur …",
+      "title": "Neuer Ginkgo nach umstrittener Fällung in Jena – doch eine Unsicherheit bleibt",
+      "teaser": "In Jena wurde ein neuer Ginkgo vor der Goethe-Apotheke gepflanzt.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Altes Autohaus in Zöllnitz wird zur Partylocation: „Da geht noch mehr“",
-      "teaser": "Gute Musik, viel Spaß und gute Laune: Eine ungenutzte Immobilie wird zwischen den …",
-      "source": "OTZ Jena"
+      "title": "Basketball: Science City Jena feiert gegen Oldenburg dritten Saisonsieg",
+      "teaser": "Die Basketballer von Science City Jena haben ihre Durststrecke beendet.",
+      "source": "MDR Thüringen"
     }
   ],
   "joke": "Was fragt ein Dalmatiner im Rewe?\nDarf ich die Punkte?",
@@ -37,5 +37,5 @@
     "2027-01-03": "Was macht ein Drache im Fußballstadion? Die Leute anfeuern.",
     "2027-01-04": "Treffen sich 2 Schafe, sagt das eine:\nMäh!\nSagt die andere: Mäh doch selber!"
   },
-  "source": "OTZ Jena · Witze: witzapi.de"
+  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
 }
