@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-29T03:43:41Z",
+  "updated_at": "2026-12-29T08:21:41Z",
   "date": "2026-12-29",
   "local": [
     {
-      "title": "Science City kann endlich wieder jubeln",
-      "teaser": "In der 1. Basketball-Bundesliga hat Science City Jena seine Niederlagenserie überwunden.",
-      "source": "MDR Thüringen"
+      "title": "Die Stadt Jena zieht den Joker und kauft ein Haus: Zahlt sich das aus?",
+      "teaser": "Das Dienstgebäude am Lutherplatz soll in städtisches Eigentum übergehen.",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Parkplatz überfüllt: „Zwischen den Jahren“ trifft sich Jena am Steinkreuz",
-      "teaser": "Der Andrang auf Jenas beliebtesten Waldparkplatz hat seine Schattenseiten.",
+      "title": "Jena feiert durch: von Knutfest bis Wintertanz im Januar",
+      "teaser": "Vom Weihnachtsbaumweitwurf bis zum Wintertanz in Münchenroda.",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Science City kann endlich wieder jubeln",
-      "teaser": "In der 1. Basketball-Bundesliga hat Science City Jena seine Niederlagenserie überwunden.",
-      "source": "MDR Thüringen"
+      "title": "Die Stadt Jena zieht den Joker und kauft ein Haus: Zahlt sich das aus?",
+      "teaser": "Das Dienstgebäude am Lutherplatz soll in städtisches Eigentum übergehen.",
+      "source": "OTZ Jena"
     },
     {
-      "title": "Parkplatz überfüllt: „Zwischen den Jahren“ trifft sich Jena am Steinkreuz",
-      "teaser": "Der Andrang auf Jenas beliebtesten Waldparkplatz hat seine Schattenseiten.",
+      "title": "Jena feiert durch: von Knutfest bis Wintertanz im Januar",
+      "teaser": "Vom Weihnachtsbaumweitwurf bis zum Wintertanz in Münchenroda.",
       "source": "OTZ Jena"
     }
   ],
@@ -37,5 +37,5 @@
     "2027-01-04": "Treffen sich 2 Schafe, sagt das eine:\nMäh!\nSagt die andere: Mäh doch selber!",
     "2027-01-05": "Ich habe ein Brötchen angerufen, aber es war belegt."
   },
-  "source": "MDR Thüringen, OTZ Jena · Witze: witzapi.de"
+  "source": "OTZ Jena · Witze: witzapi.de"
 }
