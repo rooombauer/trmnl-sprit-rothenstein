@@ -1,68 +1,34 @@
 {
-  "updated_at": "2026-12-28T08:10:31Z",
-  "date": "2026-12-28",
+  "updated_at": "2026-12-29T03:43:36Z",
+  "date": "2026-12-29",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "shelf",
-      "de": "das Regal",
-      "type": "Nomen",
-      "example": "My books are on the shelf."
+      "en": "to show",
+      "de": "zeigen",
+      "type": "Verb",
+      "example": "Can you show me your drawing?"
     },
     {
-      "en": "sad",
-      "de": "traurig",
-      "type": "Adjektiv",
-      "example": "Why are you sad?"
+      "en": "to help",
+      "de": "helfen",
+      "type": "Verb",
+      "example": "Can you help me with my homework?"
     },
     {
-      "en": "weather",
-      "de": "das Wetter",
+      "en": "bus stop",
+      "de": "die Bushaltestelle",
       "type": "Nomen",
-      "example": "The weather is sunny today."
+      "example": "Wait for me at the bus stop."
     },
     {
-      "en": "friend",
-      "de": "der Freund / die Freundin",
+      "en": "break",
+      "de": "die Pause",
       "type": "Nomen",
-      "example": "Max is my best friend."
+      "example": "We play football in the break."
     }
   ],
   "days": {
-    "2026-12-28": {
-      "words": [
-        {
-          "en": "shelf",
-          "de": "das Regal",
-          "type": "Nomen",
-          "example": "My books are on the shelf."
-        },
-        {
-          "en": "sad",
-          "de": "traurig",
-          "type": "Adjektiv",
-          "example": "Why are you sad?"
-        },
-        {
-          "en": "weather",
-          "de": "das Wetter",
-          "type": "Nomen",
-          "example": "The weather is sunny today."
-        },
-        {
-          "en": "friend",
-          "de": "der Freund / die Freundin",
-          "type": "Nomen",
-          "example": "Max is my best friend."
-        }
-      ],
-      "gestern": [
-        "die Wolke",
-        "Entschuldigung.",
-        "denken, glauben",
-        "Macht nichts."
-      ]
-    },
     "2026-12-29": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "erklären",
         "fangen",
         "manchmal"
+      ]
+    },
+    "2027-01-05": {
+      "words": [
+        {
+          "en": "to hurry",
+          "de": "sich beeilen",
+          "type": "Verb",
+          "example": "Hurry up, the bus is here!"
+        },
+        {
+          "en": "hobby",
+          "de": "das Hobby",
+          "type": "Nomen",
+          "example": "My hobby is drawing comics."
+        },
+        {
+          "en": "parents",
+          "de": "die Eltern",
+          "type": "Nomen",
+          "example": "My parents work in Jena."
+        },
+        {
+          "en": "angry",
+          "de": "wütend",
+          "type": "Adjektiv",
+          "example": "Don't be angry with me!"
+        }
+      ],
+      "gestern": [
+        "schwimmen",
+        "laut",
+        "der Wellensittich",
+        "der Onkel"
       ]
     }
   }
