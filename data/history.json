@@ -1156,5 +1156,11 @@
     "e5_avg": 1.901,
     "e5_min": 1.859,
     "station_count": 8
+  },
+  {
+    "date": "2026-12-29",
+    "e5_avg": 1.895,
+    "e5_min": 1.859,
+    "station_count": 8
   }
 ]
