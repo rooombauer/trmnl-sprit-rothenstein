@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-29T08:21:41Z",
-  "date": "2026-12-29",
+  "updated_at": "2026-12-30T01:53:16Z",
+  "date": "2026-12-30",
   "local": [
     {
-      "title": "Die Stadt Jena zieht den Joker und kauft ein Haus: Zahlt sich das aus?",
-      "teaser": "Das Dienstgebäude am Lutherplatz soll in städtisches Eigentum übergehen.",
+      "title": "Entscheidung zu Sportplatz bei Jena: „Das Überleben des Vereins hängt daran“",
+      "teaser": "Isserstedt soll einen Kunstrasenplatz bekommen.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Jena feiert durch: von Knutfest bis Wintertanz im Januar",
-      "teaser": "Vom Weihnachtsbaumweitwurf bis zum Wintertanz in Münchenroda.",
+      "title": "Dieser Geizhals brachte Jena zum Jubeln – ganz großes Kino",
+      "teaser": "Mit „A Christmas Carol“ sorgte die Jenaer Philharmonie für ein ausverkauftes …",
       "source": "OTZ Jena"
     }
   ],
   "world": [],
   "items": [
     {
-      "title": "Die Stadt Jena zieht den Joker und kauft ein Haus: Zahlt sich das aus?",
-      "teaser": "Das Dienstgebäude am Lutherplatz soll in städtisches Eigentum übergehen.",
+      "title": "Entscheidung zu Sportplatz bei Jena: „Das Überleben des Vereins hängt daran“",
+      "teaser": "Isserstedt soll einen Kunstrasenplatz bekommen.",
       "source": "OTZ Jena"
     },
     {
-      "title": "Jena feiert durch: von Knutfest bis Wintertanz im Januar",
-      "teaser": "Vom Weihnachtsbaumweitwurf bis zum Wintertanz in Münchenroda.",
+      "title": "Dieser Geizhals brachte Jena zum Jubeln – ganz großes Kino",
+      "teaser": "Mit „A Christmas Carol“ sorgte die Jenaer Philharmonie für ein ausverkauftes …",
       "source": "OTZ Jena"
     }
   ],
-  "joke": "Mathelehrer: \"Was ist die Hälfte von 637 Kilo?\"\nSchüler: \"637 Pfund.\"",
+  "joke": "„Ich hab jetzt schon tagelang nicht mehr geschlafen“ – „Bist du da nicht total am Ende?“ – „Nein, nachts schlaf ich ja gut.“",
   "jokes_by_day": {
-    "2026-12-29": "Mathelehrer: \"Was ist die Hälfte von 637 Kilo?\"\nSchüler: \"637 Pfund.\"",
     "2026-12-30": "„Ich hab jetzt schon tagelang nicht mehr geschlafen“ – „Bist du da nicht total am Ende?“ – „Nein, nachts schlaf ich ja gut.“",
     "2026-12-31": "Was ist braun und fährt einen verschneiten Hang hinunter? – Ein Snowbrot.",
     "2027-01-01": "Was ist braun, knusprig und läuft mit dem Korb durch den Wald? – Brotkäppchen.",
     "2027-01-02": "Wie nennt man einen studierten Bauern? Ackerdemiker.",
     "2027-01-03": "Was macht ein Drache im Fußballstadion? Die Leute anfeuern.",
     "2027-01-04": "Treffen sich 2 Schafe, sagt das eine:\nMäh!\nSagt die andere: Mäh doch selber!",
-    "2027-01-05": "Ich habe ein Brötchen angerufen, aber es war belegt."
+    "2027-01-05": "Ich habe ein Brötchen angerufen, aber es war belegt.",
+    "2027-01-06": "Hab mich vorhin ausgesperrt. War ganz aus dem Häuschen."
   },
   "source": "OTZ Jena · Witze: witzapi.de"
 }
