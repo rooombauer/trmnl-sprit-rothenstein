@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T20:38:16Z",
-  "updated_local": "30.12. 21:38",
+  "updated_at": "2026-12-31T10:38:52Z",
+  "updated_local": "31.12. 11:38",
   "location": "Rothenstein",
   "radius_km": 10,
   "stations": [
@@ -45,7 +45,7 @@
       "dist": "5,4 km",
       "price_main": "1,82",
       "price_sup": "9",
-      "open": false,
+      "open": true,
       "cheapest": false
     }
   ],
