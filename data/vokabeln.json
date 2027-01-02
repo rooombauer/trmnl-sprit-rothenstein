@@ -1,68 +1,34 @@
 {
-  "updated_at": "2027-01-01T08:23:56Z",
-  "date": "2027-01-01",
+  "updated_at": "2027-01-02T01:59:47Z",
+  "date": "2027-01-02",
   "topic": "Englisch · 5. Klasse",
   "words": [
     {
-      "en": "answer",
-      "de": "die Antwort",
-      "type": "Nomen",
-      "example": "I know the answer!"
+      "en": "to climb",
+      "de": "klettern",
+      "type": "Verb",
+      "example": "The cat climbs the tree."
     },
     {
-      "en": "tired",
-      "de": "müde",
+      "en": "cold",
+      "de": "kalt",
       "type": "Adjektiv",
-      "example": "I'm tired in the morning."
+      "example": "The water is too cold for swimming."
     },
     {
-      "en": "dangerous",
-      "de": "gefährlich",
+      "en": "late",
+      "de": "spät",
       "type": "Adjektiv",
-      "example": "Sharks can be dangerous."
+      "example": "Sorry, I'm late!"
     },
     {
-      "en": "bike",
-      "de": "das Fahrrad",
-      "type": "Nomen",
-      "example": "I go to school by bike."
+      "en": "to lose",
+      "de": "verlieren",
+      "type": "Verb",
+      "example": "It's okay to lose sometimes."
     }
   ],
   "days": {
-    "2027-01-01": {
-      "words": [
-        {
-          "en": "answer",
-          "de": "die Antwort",
-          "type": "Nomen",
-          "example": "I know the answer!"
-        },
-        {
-          "en": "tired",
-          "de": "müde",
-          "type": "Adjektiv",
-          "example": "I'm tired in the morning."
-        },
-        {
-          "en": "dangerous",
-          "de": "gefährlich",
-          "type": "Adjektiv",
-          "example": "Sharks can be dangerous."
-        },
-        {
-          "en": "bike",
-          "de": "das Fahrrad",
-          "type": "Nomen",
-          "example": "I go to school by bike."
-        }
-      ],
-      "gestern": [
-        "das Klassenzimmer",
-        "mutig",
-        "der Stundenplan",
-        "die Mannschaft"
-      ]
-    },
     "2027-01-02": {
       "words": [
         {
@@ -299,6 +265,40 @@
         "leicht, einfach",
         "Was ist los?",
         "oft"
+      ]
+    },
+    "2027-01-09": {
+      "words": [
+        {
+          "en": "hungry",
+          "de": "hungrig",
+          "type": "Adjektiv",
+          "example": "I'm hungry. What's for breakfast?"
+        },
+        {
+          "en": "village",
+          "de": "das Dorf",
+          "type": "Nomen",
+          "example": "We live in a village near Jena."
+        },
+        {
+          "en": "lunch",
+          "de": "das Mittagessen",
+          "type": "Nomen",
+          "example": "What's for lunch today?"
+        },
+        {
+          "en": "to ride",
+          "de": "reiten, fahren",
+          "type": "Verb",
+          "example": "I ride my bike to school."
+        }
+      ],
+      "gestern": [
+        "das Wohnzimmer",
+        "der Käse",
+        "lesen",
+        "die Ferien"
       ]
     }
   }
